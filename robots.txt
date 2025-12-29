@@ -1,0 +1,7 @@
+# robots.txt for AirSelects Marketing Site
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://airselects.com/sitemap.xml
